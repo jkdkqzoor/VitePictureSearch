@@ -73,12 +73,10 @@ async function fetchImages(){
         const res = await fetch(
             `https://pixabay.com/api/?key=${API_KEY}&q=${encodeURIComponent(query)}&page=${page}&per_page=${PER_PAGE}&image_type=photo`
             );
-            console.log(res);
 
         if(!res.ok) throw new Error(`HTTP ${res.status}`);
 
         const data = await res.json();
-        console.log(data);
 
         totalPages = Math.ceil(Math.max(1, data.totalHits / PER_PAGE));
         renderImages(data.hits, elements.gallery);
@@ -151,4 +149,5 @@ export function toggleFavorite(img){
 
 export function getFavorites(){
     return favorites;
+
 }
