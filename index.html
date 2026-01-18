@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ImgPreviewer</title>
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <header>
+      <form action="" id="searchForm">
+        <input type="text" id="searchInput" placeholder="Search Images...">
+        <button type="submit">Search</button>
+      </form>
+      <button id="favoritesBtn">★ Favorites</button>
+    </header>
+    
+    <div id="spinner" class="spinner hidden"></div>
+
+    <div id="gallery"></div>
+
+    <div id="pagination" class="pagination">
+      <button id="prevBtn" disabled>Previous</button>
+      <span id="pageInfo">Page 1 of 1</span>
+      <button id="nextBtn">Next</button>
+    </div>
+
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <div id = "closeModal" class="close"><span>&times;</span></div>
+        <img alt="Full size image" id="modalImg">
+        <div id="modalInfo"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
